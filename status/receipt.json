@@ -1,0 +1,16 @@
+{
+ "schema": 1,
+ "generated": "2027-01-02T18:29:22Z",
+ "mode": "full",
+ "fates": {
+  "streamgauges": "fresh",
+  "streamgauges-past": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}
